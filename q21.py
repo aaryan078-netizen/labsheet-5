@@ -1,0 +1,10 @@
+nested_tuple=()
+nested_tuple+=(10,20,)
+nested_tuple+=((30,40,),)
+nested_tuple+=(50,)
+nested_tuple+=((60,70),)
+print("tuple:",nested_tuple)
+#accessing elements
+print("first element:",nested_tuple[0])
+print("nested element:",nested_tuple[2])
+print("second element of nested tuple:",nested_tuple[2][1])

@@ -1,0 +1,5 @@
+tuple=(9,45,34,32,43)
+max_num=max(tuple)
+min_num=min(tuple)
+print("Min number in tuple:",min_num)
+print("Max number in tuple:",max_num)
